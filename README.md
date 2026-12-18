@@ -51,7 +51,7 @@ Source: SEC EDGAR 13F-HR information tables for the 24 funds, 2022-Q4 to 2026-Q3
 
 1. **EDGAR submissions API** lists each fund's filings. The tracker takes the latest 13F-HR for each quarter, then applies amendments in order: a restatement replaces the table and a new-holdings amendment adds to it. A 13F notice is followed to the manager it names.
 2. **The information table** (XML) is parsed. Option rows and bond principal amounts are left out.
-3. **Each position is classified** as NEW, ADD, TRIM, or EXIT. Adds and trims need a 5% change. Changes that exactly match a stock split ratio are ignored. Dollar changes price both quarters' shares at the current price, so they measure trading, not price moves.
+3. **Each position is classified** as NEW, ADD, TRIM, or EXIT. Adds and trims need a 5% change. Changes that match a stock split ratio are ignored. Dollar changes price both quarters' shares at the current price, so they measure trading, not price moves.
 4. **OpenFIGI** maps CUSIPs to tickers. Results are cached in [`data/tickers.csv`](data/tickers.csv).
 5. **[score.py](score.py)** builds each quarter's baskets and scores them against SPY.
 6. **GitHub Actions** reruns both scripts a few days after each 13F deadline and commits the new report.
