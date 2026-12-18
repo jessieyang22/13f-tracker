@@ -25,10 +25,10 @@ The latest quarter's window has not finished. Returns run to 2026-12-18.
 
 | Quarter | Side | Ranking | Entry | Basket so far | SPY so far | Excess so far | Names priced |
 |---|---|---|---|---|---|---|---|
-| 2026-Q3 | buy | fund count | 2026-11-17 | +5.2% | -0.7% | +5.9% | 10 of 10 |
-| 2026-Q3 | sell | fund count | 2026-11-17 | +1.5% | -0.7% | +2.2% | 10 of 10 |
-| 2026-Q3 | buy | dollars | 2026-11-17 | +3.4% | -0.7% | +4.2% | 10 of 10 |
-| 2026-Q3 | sell | dollars | 2026-11-17 | +0.6% | -0.7% | +1.3% | 9 of 10 |
+| 2026-Q3 | buy | fund count | 2026-11-17 | +5.3% | -0.6% | +5.9% | 10 of 10 |
+| 2026-Q3 | sell | fund count | 2026-11-17 | +1.7% | -0.6% | +2.3% | 10 of 10 |
+| 2026-Q3 | buy | dollars | 2026-11-17 | +3.7% | -0.6% | +4.3% | 10 of 10 |
+| 2026-Q3 | sell | dollars | 2026-11-17 | +0.8% | -0.6% | +1.4% | 9 of 10 |
 
 ## Every quarter
 
@@ -90,9 +90,9 @@ The latest quarter's window has not finished. Returns run to 2026-12-18.
 | 2026-Q2 | sell | fund count | 23 | 2026-08-17 | 2026-11-17 | -15.8% | -5.0% | -10.8% | 30% | 10 of 10 |
 | 2026-Q2 | buy | dollars | 23 | 2026-08-17 | 2026-11-17 | -27.0% | -5.0% | -22.0% | 40% | 10 of 10 |
 | 2026-Q2 | sell | dollars | 23 | 2026-08-17 | 2026-11-17 | -13.7% | -5.0% | -8.7% | 30% | 10 of 10 |
-| 2026-Q3 (in progress) | buy | fund count | 24 | 2026-11-17 | 2026-12-18 | +5.2% | -0.7% | +5.9% | 80% | 10 of 10 |
-| 2026-Q3 (in progress) | sell | fund count | 24 | 2026-11-17 | 2026-12-18 | +1.5% | -0.7% | +2.2% | 70% | 10 of 10 |
-| 2026-Q3 (in progress) | buy | dollars | 24 | 2026-11-17 | 2026-12-18 | +3.4% | -0.7% | +4.2% | 80% | 10 of 10 |
-| 2026-Q3 (in progress) | sell | dollars | 24 | 2026-11-17 | 2026-12-18 | +0.6% | -0.7% | +1.3% | 56% | 9 of 10 |
+| 2026-Q3 (in progress) | buy | fund count | 24 | 2026-11-17 | 2026-12-18 | +5.3% | -0.6% | +5.9% | 80% | 10 of 10 |
+| 2026-Q3 (in progress) | sell | fund count | 24 | 2026-11-17 | 2026-12-18 | +1.7% | -0.6% | +2.3% | 70% | 10 of 10 |
+| 2026-Q3 (in progress) | buy | dollars | 24 | 2026-11-17 | 2026-12-18 | +3.7% | -0.6% | +4.3% | 80% | 10 of 10 |
+| 2026-Q3 (in progress) | sell | dollars | 24 | 2026-11-17 | 2026-12-18 | +0.8% | -0.6% | +1.4% | 56% | 9 of 10 |
 
 Name-level returns are in [data/track_record_names.csv](../data/track_record_names.csv).
