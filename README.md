@@ -20,7 +20,7 @@ What it shows is mostly noise.
 
 - One quarter carries the buy average. The 2023-Q3 basket beat SPY by 24.2 points, and ARM alone (up 141%) added 12.9 of them. Without that quarter the average is +0.5%.
 - No t-stat reaches 2. The lists repeat the same mega caps, and 34 of the 140 buy slots were also on that quarter's sell list. Fourteen quarters describe what happened. They do not show skill.
-- 2026-Q3 is in progress. Its consensus buys are up 5.2% against SPY's -0.7% from 2026-11-17 to 2026-12-18, one month into a three month window.
+- 2026-Q3 is in progress. Its consensus buys were 5.9 points ahead of SPY from 2026-11-17 to 2026-12-18, one month into a three month window. The track record page has the latest figure.
 
 Validated: no look-ahead. A fund counts toward a quarter's basket only if every filing behind its trades, amendments included, is dated on or before that quarter's deadline. Between 21 and 24 funds pass each quarter. 7 of the 600 scored name slots had no price (Activision and Janus Henderson were acquired, Qorvo and four Liberty Media tracking stock slots have no mapped ticker) and are left out of their basket.
 
